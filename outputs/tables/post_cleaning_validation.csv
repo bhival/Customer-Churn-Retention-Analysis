@@ -1,0 +1,42 @@
+check,violations
+users: null primary keys,0
+users: duplicate primary keys,0
+app_events: null primary keys,0
+app_events: duplicate primary keys,0
+app_events: orphan users,0
+subscriptions: null primary keys,0
+subscriptions: duplicate primary keys,0
+subscriptions: orphan users,0
+transactions: null primary keys,0
+transactions: duplicate primary keys,0
+transactions: orphan users,0
+support_tickets: null primary keys,0
+support_tickets: duplicate primary keys,0
+support_tickets: orphan users,0
+user_feedback: null primary keys,0
+user_feedback: duplicate primary keys,0
+user_feedback: orphan users,0
+notifications: null primary keys,0
+notifications: duplicate primary keys,0
+notifications: orphan users,0
+user_churn_labels: null primary keys,0
+user_churn_labels: duplicate primary keys,0
+user_churn_labels: orphan users,0
+Transaction subscription integrity,0
+Transaction ownership,0
+Invalid age,0
+Invalid profile completion,0
+Negative event durations,0
+Negative prices,0
+Negative payment amounts,0
+Invalid subscription interval,0
+Invalid feedback ratings,0
+Invalid NPS,0
+Negative resolution time,0
+Invalid support rating,0
+Notification open before send,0
+Opened without delivery,0
+Opened without timestamp,0
+Missing churn label users,0
+Engagement churn mismatch,0
+Paid churn mismatch,0

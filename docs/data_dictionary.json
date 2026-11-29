@@ -1,0 +1,122 @@
+{
+  "users.csv": {
+    "rows": 15000,
+    "purpose": "One row per registered user.",
+    "columns": {
+      "user_id": "Primary key; stable user identifier.",
+      "signup_date": "Account registration timestamp; use for acquisition cohorts.",
+      "age": "User age in years.",
+      "gender": "Self-reported gender category.",
+      "city": "User city.",
+      "acquisition_channel": "How the user discovered the app.",
+      "platform": "Primary signup platform.",
+      "device_segment": "Broad device-price/type segment.",
+      "email_verified": "Whether email verification was completed.",
+      "profile_completion_pct": "Profile completion percentage from 0 to 100.",
+      "marketing_opt_in": "Whether user opted in to marketing communications."
+    }
+  },
+  "app_events.csv": {
+    "rows": 360446,
+    "purpose": "Event-level product analytics; multiple rows per user and session.",
+    "columns": {
+      "event_id": "Event identifier; duplicates intentionally included for cleaning practice.",
+      "user_id": "Foreign key to users.user_id.",
+      "session_id": "Session identifier.",
+      "event_timestamp": "Time the event occurred.",
+      "event_name": "Product event such as app_open, message_sent, match_created or video_call_started.",
+      "duration_seconds": "Event duration in seconds; some values are missing.",
+      "platform": "Platform on which event occurred.",
+      "screen_name": "App screen where event occurred."
+    }
+  },
+  "subscriptions.csv": {
+    "rows": 7878,
+    "purpose": "One row per subscription billing period; users may have multiple periods.",
+    "columns": {
+      "subscription_id": "Primary key.",
+      "user_id": "Foreign key to users.user_id.",
+      "plan_name": "Subscription tier.",
+      "start_date": "Start of paid period.",
+      "end_date": "Scheduled end/expiry of paid period.",
+      "subscription_status": "Active, Cancelled or Expired.",
+      "auto_renew": "Whether auto-renew was enabled.",
+      "price_inr": "Listed subscription price in INR; some values are missing.",
+      "cancellation_date": "Cancellation timestamp, if cancelled.",
+      "billing_cycle": "Billing cycle category."
+    }
+  },
+  "transactions.csv": {
+    "rows": 8285,
+    "purpose": "Payment attempts and successful subscription transactions.",
+    "columns": {
+      "transaction_id": "Transaction identifier; a small number of exact duplicate rows are included.",
+      "subscription_id": "Foreign key to subscriptions.subscription_id.",
+      "user_id": "Foreign key to users.user_id.",
+      "transaction_date": "Payment attempt timestamp.",
+      "amount_inr": "Amount charged in INR.",
+      "currency": "Currency code.",
+      "payment_method": "UPI, card, wallet or net banking; some values are missing.",
+      "payment_status": "Success or Failed.",
+      "transaction_type": "Subscription Purchase or Payment Retry.",
+      "payment_reference": "Synthetic payment reference."
+    }
+  },
+  "support_tickets.csv": {
+    "rows": 5200,
+    "purpose": "Customer support contacts and issue resolution.",
+    "columns": {
+      "ticket_id": "Primary key.",
+      "user_id": "Foreign key to users.user_id.",
+      "ticket_created_at": "Ticket creation timestamp.",
+      "ticket_category": "Reason for contacting support.",
+      "priority": "Ticket priority.",
+      "ticket_status": "Resolved, Pending or Escalated; inconsistent casing exists.",
+      "resolution_time_hours": "Time to resolution, missing for unresolved tickets.",
+      "support_channel": "In-app chat, email or help centre.",
+      "support_rating": "Post-resolution support rating from 1 to 5."
+    }
+  },
+  "user_feedback.csv": {
+    "rows": 8500,
+    "purpose": "User satisfaction and NPS feedback.",
+    "columns": {
+      "feedback_id": "Primary key.",
+      "user_id": "Foreign key to users.user_id.",
+      "feedback_date": "Feedback submission date.",
+      "feedback_source": "Where feedback was collected.",
+      "rating_1_to_5": "Satisfaction rating; a few invalid 6 values are intentionally included.",
+      "nps_score": "Net Promoter Score response from 0 to 10.",
+      "feedback_text": "Short synthetic free-text feedback.",
+      "platform": "Platform used."
+    }
+  },
+  "notifications.csv": {
+    "rows": 42000,
+    "purpose": "Notification delivery and engagement.",
+    "columns": {
+      "notification_id": "Primary key.",
+      "user_id": "Foreign key to users.user_id.",
+      "sent_at": "Notification sent timestamp.",
+      "notification_type": "Notification category.",
+      "delivered": "Whether notification was delivered.",
+      "opened": "Whether notification was opened; a few values are missing.",
+      "opened_at": "Open timestamp, if opened.",
+      "channel": "Push, in-app or email."
+    }
+  },
+  "user_churn_labels.csv": {
+    "rows": 15000,
+    "purpose": "User-level target labels for churn analysis; labels are derived from event/subscription data.",
+    "columns": {
+      "user_id": "Primary key and foreign key to users.user_id.",
+      "observation_end_date": "Fixed observation cut-off date: 2025-12-31.",
+      "last_activity_at": "Latest recorded product event.",
+      "days_since_last_activity": "Days between last activity and observation date.",
+      "engagement_churn_30d": "True if no recorded activity in the 30 days before cut-off.",
+      "paid_subscription_churn": "True if latest paid subscription period is cancelled or expired.",
+      "latest_subscription_status": "Latest paid status, or Never Paid.",
+      "subscription_churn_date": "Cancellation or expiry date when applicable."
+    }
+  }
+}

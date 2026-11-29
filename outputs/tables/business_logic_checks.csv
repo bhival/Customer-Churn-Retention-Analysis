@@ -1,0 +1,10 @@
+check,violations
+invalid_age,0
+invalid_profile_completion,0
+negative_event_duration,0
+invalid_feedback_rating,35
+invalid_nps,0
+subscription_end_before_start,0
+negative_payment_amount,0
+negative_resolution_time,0
+notification_open_before_sent,0

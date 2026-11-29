@@ -1,0 +1,10 @@
+ticket_category,users,churn_pct,median_resolution_hours
+App performance,604,49.83443708609271,7.7
+Fake profile / safety,466,48.712446351931334,7.1
+Feature request,556,51.438848920863315,7.9
+Harassment report,301,47.176079734219265,8.1
+Login problem,603,48.59038142620232,7.2
+Match / connection issue,604,48.841059602649004,7.2
+Other,605,48.264462809917354,7.8
+Payment issue,711,50.773558368495074,7.3
+Subscription cancellation,659,49.165402124430955,7.2

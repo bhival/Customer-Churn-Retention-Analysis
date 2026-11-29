@@ -1,0 +1,9 @@
+table,raw_rows,cleaned_rows,removed_rows,raw_missing_cells,cleaned_missing_cells
+users,15000,15000,0,670,0
+app_events,360446,360196,250,1443,1440
+subscriptions,7878,7878,0,7362,7315
+transactions,8285,8250,35,33,0
+support_tickets,5200,5200,0,2270,2270
+user_feedback,8500,8500,0,0,35
+notifications,42000,42000,0,24470,24412
+user_churn_labels,15000,15000,0,10423,10423

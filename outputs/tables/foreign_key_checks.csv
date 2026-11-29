@@ -1,0 +1,10 @@
+table,check,violations
+app_events,user_id,0
+subscriptions,user_id,0
+transactions,user_id,0
+support_tickets,user_id,0
+user_feedback,user_id,0
+notifications,user_id,0
+user_churn_labels,user_id,0
+transactions,subscription_id,0
+transactions,subscription_owner_mismatch,0

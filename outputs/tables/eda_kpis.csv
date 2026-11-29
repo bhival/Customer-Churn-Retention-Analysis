@@ -1,0 +1,12 @@
+metric,value
+registered_users,15000.0
+engagement_churn_users,7521.0
+engagement_churn_pct,50.13999999999999
+engagement_retained_pct,49.86000000000001
+ever_paid_users,5271.0
+ever_paid_pct,35.14
+paid_churn_users,4577.0
+paid_churn_pct,86.83361790931512
+active_latest_paid_users,694.0
+successful_payment_inr,3795087.0
+payment_failure_pct,5.903030303030303

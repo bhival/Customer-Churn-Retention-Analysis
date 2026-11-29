@@ -1,0 +1,9 @@
+table,rows,columns,exact_duplicates,duplicate_key_rows,null_keys
+users,15000,11,0,0,0
+app_events,360446,8,250,250,0
+subscriptions,7878,10,0,0,0
+transactions,8285,10,35,35,0
+support_tickets,5200,9,0,0,0
+user_feedback,8500,8,0,0,0
+notifications,42000,8,0,0,0
+user_churn_labels,15000,8,0,0,0

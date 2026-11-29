@@ -1,0 +1,14 @@
+field,Before,After
+users.gender,2.5,0.0
+users.city,1.1666666666666667,0.0
+users.acquisition_channel,0.8,0.0
+app_events.duration_seconds,0.4003373598264372,0.3997823407256049
+subscriptions.price_inr,0.5965981213505966,0.0
+subscriptions.cancellation_date,92.85351612084285,92.85351612084285
+transactions.payment_method,0.3983101991550996,0.0
+support_tickets.resolution_time_hours,21.826923076923077,21.826923076923077
+support_tickets.support_rating,21.826923076923077,21.826923076923077
+user_feedback.rating_1_to_5,0.0,0.411764705882353
+notifications.opened,0.3,0.1619047619047619
+notifications.opened_at,57.96190476190476,57.96190476190476
+user_churn_labels.subscription_churn_date,69.48666666666666,69.48666666666666

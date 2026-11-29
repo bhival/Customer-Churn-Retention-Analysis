@@ -1,0 +1,9 @@
+file,rows,columns,grain
+users.csv,15000,11,one row per user
+app_events.csv,360446,8,one row per product event
+subscriptions.csv,7878,10,one row per subscription period
+transactions.csv,8285,10,one row per payment attempt
+support_tickets.csv,5200,9,one row per support ticket
+user_feedback.csv,8500,8,one row per feedback response
+notifications.csv,42000,8,one row per notification
+user_churn_labels.csv,15000,8,one row per user at observation cut-off
